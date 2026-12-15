@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ScatterPal/ScatterPal.csproj" />
+  <Project Path="NCounter/NCounter.csproj" />
+  <Project Path="ScatterPal.Tests/ScatterPal.Tests.csproj" />
+</Solution>
