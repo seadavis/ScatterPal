@@ -5,8 +5,8 @@
     <GenerateTestingPlatformEntryPoint>false</GenerateTestingPlatformEntryPoint>
   </PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="../ScatterPal/ScatterPal.csproj" />
     <ProjectReference Include="../NCounter/NCounter.csproj" />
+    <ProjectReference Include="..\ScatterPal.MarkdownParsing\ScatterPal.Markdown.csproj" />
     <PackageReference Include="Microsoft.Testing.Platform.MSBuild" Version="$(MtpVersion)" />
   </ItemGroup>
 </Project>

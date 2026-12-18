@@ -6,12 +6,12 @@ namespace NCounter;
 
 public static class NCounterRunner
 {
-    public static async Task<int> RunAsync(string[] args, Assembly testAssembly)
+    public static async Task<int> RunAsync(string[] args, Assembly testAssembly, GeneratorCollection collection)
     {
         var builder = await TestApplication.CreateBuilderAsync(args);
         builder.RegisterTestFramework(
             _ => new FrameworkCapabilities(),
-            (_, _) => new NCounterFramework(TestDiscovery.Discover(testAssembly)));
+            (_, _) => new NCounterFramework(TestDiscovery.Discover(testAssembly), collection));
 
         using var app = await builder.BuildAsync();
         return await app.RunAsync();

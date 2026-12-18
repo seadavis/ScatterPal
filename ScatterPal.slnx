@@ -1,5 +1,6 @@
 <Solution>
-  <Project Path="ScatterPal/ScatterPal.csproj" />
   <Project Path="NCounter/NCounter.csproj" />
-  <Project Path="ScatterPal.Tests/ScatterPal.Tests.csproj" />
+  <Project Path="ScatterPal.MarkdownParsing/ScatterPal.Markdown.csproj" Id="9b44e3c2-167d-43d6-92a2-603fd7e46ced" />
+  <Project Path="ScatterPal.Tests/ScatterPal.Markdown.Tests.csproj" />
+  <Project Path="ScatterPal/ScatterPal.csproj" />
 </Solution>

@@ -5,7 +5,7 @@ using Microsoft.Testing.Platform.Requests;
 
 namespace NCounter;
 
-internal sealed class NCounterFramework(MethodInfo[] tests) : ITestFramework, IDataProducer
+internal sealed class NCounterFramework(MethodInfo[] tests, GeneratorCollection collection) : ITestFramework, IDataProducer
 {
     public Type[] DataTypesProduced => [typeof(TestNodeUpdateMessage)];
     public string Uid => "NCounter";
@@ -62,7 +62,7 @@ internal sealed class NCounterFramework(MethodInfo[] tests) : ITestFramework, ID
                 TestNodeStateProperty result;
                 try
                 {
-                    TestDiscovery.Execute(method);
+                    TestDiscovery.Execute(method, collection);
                     result = PassedTestNodeStateProperty.CachedInstance;
                 }
                 catch (Exception error)
