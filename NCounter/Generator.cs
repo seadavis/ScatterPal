@@ -1,5 +1,4 @@
-﻿using System.Data;
-using System.Linq.Expressions;
+﻿using System.Linq.Expressions;
 using System.Reflection;
 
 namespace NCounter
@@ -9,18 +8,11 @@ namespace NCounter
         int MaximumLength,
         PropertyInfo Property);
 
-    public abstract class Generator
+    public abstract class Generator 
     {
         private readonly List<PropertyConstraint> _constraints = [];
 
         internal List<PropertyConstraint> Constraints { get { return _constraints; } }
-
-    }
-
-
-    public abstract class Generator<T> : Generator
-    {
-       
         public void Where<T>(
             Expression<Func<T, bool>> expression)
         {

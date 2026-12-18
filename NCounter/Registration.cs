@@ -1,4 +1,6 @@
-﻿namespace NCounter
+﻿using NCounter.Generators;
+
+namespace NCounter
 {
     public class GeneratorCollection
     {

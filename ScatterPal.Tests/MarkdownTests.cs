@@ -1,4 +1,5 @@
-using NCounter;
+using NCounter.Assertion;
+using NCounter.Attributes;
 using ScatterPal.MarkdownParsing;
 
 namespace ScatterPal.Tests;

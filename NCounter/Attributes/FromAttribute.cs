@@ -1,5 +1,4 @@
-﻿
-namespace NCounter
+﻿namespace NCounter.Attributes
 {
     [AttributeUsage(AttributeTargets.Parameter)]
     public sealed class FromAttribute<T> : Attribute

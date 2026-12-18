@@ -1,6 +1,6 @@
 ﻿using System.Runtime.CompilerServices;
 
-namespace NCounter
+namespace NCounter.Assertion
 {
     public sealed class AssertionException(string message)
         : Exception(message);

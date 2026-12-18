@@ -1,6 +1,4 @@
-﻿
-
-namespace NCounter
+﻿namespace NCounter.Generators
 {
     internal sealed class StringGenerator : ValueGenerator<string>
     {
